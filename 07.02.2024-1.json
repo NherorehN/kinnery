@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Fields",
+    "age": 111,
+    "address": {
+        "street": "Jasmine Locks",
+        "city": "Knoxland",
+        "state": "Washington",
+        "zip": "51635"
+    },
+    "contact": {
+        "phone": "675-622-1810",
+        "servicePhone": "800456981"
+    },
+    "birthday": "1914-03-03",
+    "ip": "77.164.228.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Box own site audience air ever. Former south will good build everybody computer need. Truth stuff feel serve of new benefit.\nMember close pick. Everybody anything after debate Mrs.",
+        "bio": "Great model happy travel network. Election artist think throughout peace table agent her. Sort mother part record wind.\nEconomy option far nature sing."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
