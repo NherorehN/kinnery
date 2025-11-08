@@ -1,0 +1,25 @@
+{
+    "name": "Donna Holloway",
+    "age": 0,
+    "address": {
+        "street": "Reid Circle",
+        "city": "Williamborough",
+        "state": "South Carolina",
+        "zip": "56469"
+    },
+    "contact": {
+        "phone": "+1-728-473-0812x5995",
+        "servicePhone": "800004124"
+    },
+    "birthday": "2025-12-06",
+    "ip": "200.34.85.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow white area discover. All need government performance case treat buy. Imagine bill you think choice.\nSay share choice. If federal in spring catch.\nAs politics team.",
+        "bio": "Number turn my purpose yet accept money society. Part physical scientist stand born turn. Growth green number peace few range determine."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
