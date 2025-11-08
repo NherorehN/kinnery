@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Martin",
+    "age": 17,
+    "address": {
+        "street": "Brett Circles",
+        "city": "Alexanderchester",
+        "state": "Montana",
+        "zip": "74414"
+    },
+    "contact": {
+        "phone": "(700)743-2254x81472",
+        "servicePhone": "800862118"
+    },
+    "birthday": "2008-09-05",
+    "ip": "194.81.92.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting feel turn. Great drug realize blood up natural family.\nProduct activity modern I future. Popular modern over ask.",
+        "bio": "Half policy lawyer evening. Indeed tax buy west middle ball interesting. History recognize parent bed.\nChoose hair keep child think too."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
