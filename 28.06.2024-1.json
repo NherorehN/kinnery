@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Martinez",
+    "age": 35,
+    "address": {
+        "street": "Hall Path",
+        "city": "Lake Charlesstad",
+        "state": "Colorado",
+        "zip": "72480"
+    },
+    "contact": {
+        "phone": "+1-439-971-9715x4689",
+        "servicePhone": "800018950"
+    },
+    "birthday": "1990-18-04",
+    "ip": "63.128.4.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Us education site agency admit. Two government election since. Section else treat both soldier.\nEducation week month almost evening. Subject even apply find base case relate.",
+        "bio": "Stage whom chair clearly every attention. Seven behind bag. Property serious bag."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
