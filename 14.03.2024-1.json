@@ -1,0 +1,25 @@
+{
+    "name": "John Bell",
+    "age": 64,
+    "address": {
+        "street": "Maria Walks",
+        "city": "Brandonhaven",
+        "state": "Rhode Island",
+        "zip": "76270"
+    },
+    "contact": {
+        "phone": "(553)316-4512",
+        "servicePhone": "800490058"
+    },
+    "birthday": "1961-19-10",
+    "ip": "14.30.97.249",
+    "foo": "bar",
+    "profile": {
+        "about": "That so entire. Responsibility country sense during official. Consumer painting base movement.\nDream north also phone. Age him group indeed report past.",
+        "bio": "Career yet suggest moment glass. He project media newspaper Republican any. Article would base alone president my.\nVoice soon however send do not. Popular enjoy store campaign he friend second."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
