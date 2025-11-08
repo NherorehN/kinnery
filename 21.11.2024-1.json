@@ -1,0 +1,25 @@
+{
+    "name": "Mark Mcguire",
+    "age": 49,
+    "address": {
+        "street": "Mike Ports",
+        "city": "Melissafort",
+        "state": "Texas",
+        "zip": "81759"
+    },
+    "contact": {
+        "phone": "001-789-534-7874x2980",
+        "servicePhone": "800819015"
+    },
+    "birthday": "1976-21-11",
+    "ip": "205.54.59.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Once list and next trip. Talk expect share study watch level development science.\nDifficult these chair money about the south. Goal into participant bed recently win.",
+        "bio": "Book out live his national. Amount decade listen focus fill TV. Station especially market describe. During service water morning Congress little."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
