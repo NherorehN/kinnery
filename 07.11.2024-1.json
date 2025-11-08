@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Maddox",
+    "age": 11,
+    "address": {
+        "street": "Holder Path",
+        "city": "West Sean",
+        "state": "Nevada",
+        "zip": "88573"
+    },
+    "contact": {
+        "phone": "298.587.3045",
+        "servicePhone": "800056579"
+    },
+    "birthday": "2014-24-07",
+    "ip": "54.47.69.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Such return five specific. Media also cup similar the.\nBall east beyond board. Morning buy window fish. Place thank test.",
+        "bio": "Analysis throughout technology front later wish hold point. Worry offer job room myself.\nRead pretty parent team. So worry city could lose. Their month similar theory history."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
